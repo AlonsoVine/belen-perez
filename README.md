@@ -2,7 +2,7 @@
 
 Web portfolio de la violinista Belén Pérez Mora: un recorrido con scroll por el interior de su violín en 3D, trayectoria, proyecto propio, repertorio, galería y contrataciones.
 
-**Web desplegada:** https://alonsovine.github.io/belen-perez/
+**Web desplegada:** https://belen-perez.alonsovine.com/
 
 ## Desarrollo en local
 
